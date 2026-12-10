@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音速识谱 YS Read Music</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #1c1c1e; --muted: #6e6e73;
+    --line: #e5e5ea; --card: #f7f7f9; --accent: #d6336c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101012; --fg: #f2f2f7; --muted: #9b9ba1; --line: #2c2c30; --card: #1a1a1d; --accent: #ff5c8a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 22px 72px; }
+  h1 { font-size: 30px; line-height: 1.22; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 15px; margin: 0 0 40px; }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 18px 20px; margin: 0 0 12px;
+    transition: border-color .15s ease;
+  }
+  a.card:hover { border-color: var(--accent); }
+  a.card strong { display: block; font-size: 17px; margin: 0 0 3px; }
+  a.card span { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>音速识谱 YS Read Music</h1>
+  <p class="sub">iPad 上的跟唱、分轨与谱面转写 · iPad lyrics, stems and score transcription</p>
+
+  <a class="card" href="privacy-policy.html">
+    <strong>隐私政策 / Privacy Policy</strong>
+    <span>不收集个人信息，音频不上传 · No personal data collected, audio never uploaded</span>
+  </a>
+
+  <a class="card" href="support.html">
+    <strong>技术支持 / Support</strong>
+    <span>导入、识别耗时、校准与问题反馈 · Import, transcription time, calibration, bug reports</span>
+  </a>
+
+  <footer>© 2026 音速识谱 YS Read Music</footer>
+</div>
+</body>
+</html>

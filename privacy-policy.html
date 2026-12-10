@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音速识谱 YS Read Music — 隐私政策 / Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6e6e73;
+    --line: #e5e5ea;
+    --card: #f7f7f9;
+    --accent: #d6336c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101012;
+      --fg: #f2f2f7;
+      --muted: #9b9ba1;
+      --line: #2c2c30;
+      --card: #1a1a1d;
+      --accent: #ff5c8a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+  h1 { font-size: 27px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .lang { display: inline-flex; gap: 6px; margin-top: 16px; }
+  .lang a {
+    font-size: 13px; text-decoration: none; color: var(--fg);
+    border: 1px solid var(--line); background: var(--card);
+    padding: 4px 11px; border-radius: 999px;
+  }
+  section { margin: 0 0 26px; }
+  h2 { font-size: 17px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  p { margin: 0 0 10px; }
+  .lead { font-size: 17px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin: 0 0 26px;
+  }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 0 0 5px; }
+  code { font-size: 14px; background: var(--card); padding: 1px 5px; border-radius: 4px; }
+  a { color: var(--accent); }
+  .en { display: none; }
+  body[data-lang="en"] .zh { display: none; }
+  body[data-lang="en"] .en { display: block; }
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  .rule { height: 1px; background: var(--line); margin: 42px 0; }
+</style>
+</head>
+<body data-lang="zh">
+<div class="wrap">
+
+  <header>
+    <h1 class="zh">隐私政策</h1>
+    <h1 class="en">Privacy Policy</h1>
+    <p class="sub zh">音速识谱 YS Read Music · 最后更新：2026 年 12 月 5 日</p>
+    <p class="sub en">YS Read Music · Last updated: 5 December 2026</p>
+    <div class="lang">
+      <a href="#" onclick="setLang('zh');return false;">中文</a>
+      <a href="#" onclick="setLang('en');return false;">English</a>
+    </div>
+  </header>
+
+  <!-- 中文 -->
+  <div class="zh">
+    <div class="card">
+      <p class="lead"><strong>一句话概括：</strong>音速识谱不需要账号，不收集、不上传你的任何个人信息。你的音乐只留在你自己的设备上。没有统计 SDK，没有广告，没有追踪。</p>
+    </div>
+
+    <section>
+      <h2>1. 本地文件</h2>
+      <p>你通过文件选择器、系统音乐库、隔空投送、数据线或局域网传入的歌曲与歌词，会被复制到本 App 的沙盒目录内，用于播放、分轨和鼓谱识别。这些文件不会被上传到任何服务器，也不会离开这台设备。</p>
+      <p>App 仅在你主动操作时读取文件：导入、播放、分离音轨、识别鼓谱。删除 App 即连同这些文件一起清除。</p>
+    </section>
+
+    <section>
+      <h2>2. 在线歌词搜索</h2>
+      <p>该功能默认开启，也可以随时在「设置 → 歌词」中关闭。</p>
+      <p>搜索时会把<strong>歌名、歌手、时长</strong>发送给你选择的歌词服务。默认按「自动」策略依次尝试 Lrclib 与网易云的公开接口；你也可以改为自己部署的 LDDC 服务，或在设置里指定其中某一个来源。所选服务会看到这些关键词，用于返回匹配的歌词。</p>
+      <p>这些请求中不附带任何设备标识、账号信息或使用行为。关闭该功能后 App 完全离线，只读取你本地已有的 <code>.lrc</code> 文件。</p>
+    </section>
+
+    <section>
+      <h2>3. 局域网传输</h2>
+      <p>在「导入歌曲 &amp; 歌词」页面开启 Wi-Fi 传输时，App 会在这台设备上临时监听一个本地端口，让同一 Wi-Fi 下的电脑或浏览器上传文件。传输过程中，同一网络内的其他设备理论上也能访问该端口，因此请只在自己的可信网络下使用；离开该页面即自动关闭监听。</p>
+    </section>
+
+    <section>
+      <h2>4. 系统音乐库</h2>
+      <p>只有当你主动点击「从系统音乐库导入」时，App 才会读取你选中的歌曲，读取后立即复制一份到沙盒。App 不会修改、删除或上传系统音乐库中的任何内容。</p>
+    </section>
+
+    <section>
+      <h2>5. 本机模型</h2>
+      <p>音轨分离、鼓谱识别、简谱转写所用的神经网络模型都随 App 一起打包，全部在本机运行。音频不会因为识别而被上传，模型也不会把任何片段或结果回传。</p>
+    </section>
+
+    <section>
+      <h2>6. 诊断与统计</h2>
+      <p>App 没有接入任何统计、广告、崩溃上报或推送 SDK，也不会生成设备标识符用于追踪。App 不向开发者回传任何使用数据。</p>
+    </section>
+
+    <section>
+      <h2>7. 数据留存与删除</h2>
+      <p>所有数据（歌曲、歌词、分轨结果、鼓谱缓存、偏好设置）都保存在本机。删除 App 即全部清除，我们不保留任何副本。</p>
+    </section>
+
+    <section>
+      <h2>8. 儿童隐私</h2>
+      <p>App 不面向 13 岁以下儿童，也不会有意收集儿童的信息。由于完全不收集数据，儿童使用同样不会产生个人信息留存。</p>
+    </section>
+
+    <section>
+      <h2>9. 政策更新</h2>
+      <p>如果功能变化影响到数据处理方式，本页会随 App 版本更新，并在 App Store 的版本说明中提示。</p>
+    </section>
+
+    <section>
+      <h2>10. 联系我们</h2>
+      <p>对本政策有任何疑问，或需要反馈问题，请发邮件至 <a href="mailto:chuvface@gmail.com">chuvface@gmail.com</a>。我们通常在 3 个工作日内回复。</p>
+    </section>
+  </div>
+
+  <!-- English -->
+  <div class="en">
+    <div class="card">
+      <p class="lead"><strong>In short:</strong> YS Read Music needs no account and collects no personal data. Your music never leaves your device. No analytics, no ads, no tracking.</p>
+    </div>
+
+    <section>
+      <h2>1. Your files</h2>
+      <p>Songs and lyrics you bring in through the file picker, the system music library, AirDrop, a cable, or Wi-Fi transfer are copied into the app's sandbox for playback, stem separation, and drum transcription. They are never uploaded to any server and never leave this device.</p>
+      <p>The app reads files only when you act: import, play, separate stems, or transcribe a drum score. Deleting the app removes all of them.</p>
+    </section>
+
+    <section>
+      <h2>2. Online lyrics search</h2>
+      <p>This feature is on by default and can be turned off at any time in Settings → Lyrics.</p>
+      <p>When searching, the <strong>song title, artist, and duration</strong> are sent to the lyrics service you selected. In the default "Auto" mode the app tries the public Lrclib endpoint first and the public NetEase endpoint as a fallback; you can instead point it at your own LDDC server, or pick a single source. That service sees these keywords in order to return matching lyrics.</p>
+      <p>No device identifiers, account details, or usage behaviour are attached to these requests. With the feature off, the app works fully offline and only reads <code>.lrc</code> files already on your device.</p>
+    </section>
+
+    <section>
+      <h2>3. Wi-Fi transfer</h2>
+      <p>While the transfer page is open, the app listens on a local port so a computer or browser on the same Wi-Fi network can upload files. Other devices on that network could reach the same port, so use it only on a network you trust. Leaving the page stops the server.</p>
+    </section>
+
+    <section>
+      <h2>4. System music library</h2>
+      <p>Songs are read only when you explicitly choose to import from the system music library, and are copied into the sandbox immediately. The app never modifies, deletes, or uploads anything in your library.</p>
+    </section>
+
+    <section>
+      <h2>5. On-device models</h2>
+      <p>The neural networks used for stem separation, drum transcription, and numbered-notation transcription ship inside the app and run entirely on this device. Audio is never uploaded for recognition, and no fragments or results are sent back.</p>
+    </section>
+
+    <section>
+      <h2>6. Analytics</h2>
+      <p>The app ships no analytics, advertising, crash-reporting, or push SDK, and generates no identifiers for tracking. No usage data is sent back to the developer.</p>
+    </section>
+
+    <section>
+      <h2>7. Retention and deletion</h2>
+      <p>Everything (songs, lyrics, separated stems, score caches, preferences) is stored on this device. Deleting the app removes all of it; we keep no copies.</p>
+    </section>
+
+    <section>
+      <h2>8. Children</h2>
+      <p>The app is not directed at children under 13 and does not knowingly collect information from them. Since no data is collected at all, no personal information is retained.</p>
+    </section>
+
+    <section>
+      <h2>9. Changes</h2>
+      <p>If a feature change affects how data is handled, this page will be updated with the app release and noted in the App Store release notes.</p>
+    </section>
+
+    <section>
+      <h2>10. Contact</h2>
+      <p>Questions about this policy, or need to report a problem? Email <a href="mailto:chuvface@gmail.com">chuvface@gmail.com</a>. We usually reply within three business days.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p class="zh">© 2026 音速识谱 YS Read Music · <a href="support.html">技术支持</a></p>
+    <p class="en">© 2026 YS Read Music · <a href="support.html">Support</a></p>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    document.body.setAttribute('data-lang', l);
+    document.documentElement.lang = l === 'en' ? 'en' : 'zh-Hans';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var want = saved || ((navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+    setLang(want);
+  })();
+</script>
+</body>
+</html>

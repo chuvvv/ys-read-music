@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音速识谱 YS Read Music — 技术支持 / Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6e6e73;
+    --line: #e5e5ea;
+    --card: #f7f7f9;
+    --accent: #d6336c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101012;
+      --fg: #f2f2f7;
+      --muted: #9b9ba1;
+      --line: #2c2c30;
+      --card: #1a1a1d;
+      --accent: #ff5c8a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+  h1 { font-size: 27px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .lang { display: inline-flex; gap: 6px; margin-top: 16px; }
+  .lang a {
+    font-size: 13px; text-decoration: none; color: var(--fg);
+    border: 1px solid var(--line); background: var(--card);
+    padding: 4px 11px; border-radius: 999px;
+  }
+  section { margin: 0 0 26px; }
+  h2 { font-size: 17px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  p { margin: 0 0 10px; }
+  .lead { font-size: 17px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin: 0 0 26px;
+  }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 0 0 5px; }
+  code { font-size: 14px; background: var(--card); padding: 1px 5px; border-radius: 4px; }
+  a { color: var(--accent); }
+  .en { display: none; }
+  body[data-lang="en"] .zh { display: none; }
+  body[data-lang="en"] .en { display: block; }
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body data-lang="zh">
+<div class="wrap">
+
+  <header>
+    <h1 class="zh">技术支持</h1>
+    <h1 class="en">Support</h1>
+    <p class="sub zh">音速识谱 YS Read Music</p>
+    <p class="sub en">YS Read Music</p>
+    <div class="lang">
+      <a href="#" onclick="setLang('zh');return false;">中文</a>
+      <a href="#" onclick="setLang('en');return false;">English</a>
+    </div>
+  </header>
+
+  <!-- 中文 -->
+  <div class="zh">
+    <div class="card">
+      <p class="lead"><strong>需要帮助？</strong>发邮件到 <a href="mailto:chuvface@gmail.com">chuvface@gmail.com</a>，并附上设备型号、系统版本和一段问题描述。我们通常在 3 个工作日内回复。</p>
+    </div>
+
+    <section>
+      <h2>怎么导入歌曲</h2>
+      <p>首页右上角「+」提供四个入口：文件选择器、系统音乐库、隔空投送／数据线拷入沙盒、局域网 Wi-Fi 传输。歌词用同名的 <code>.lrc</code> 文件放在歌曲旁边即可自动配对。</p>
+    </section>
+
+    <section>
+      <h2>识别功能为什么慢</h2>
+      <p>音轨分离、鼓谱识别、简谱转写都在本机用神经网络完成，不联网、不上传音频，代价是耗时。一首 4 分钟的歌曲首次分轨大约需要几十秒，结果会缓存，二次打开不再重算。</p>
+      <p>「逐字对齐」需要额外下载一个语音模型，属于可选功能；不下载也能正常跟唱，只是不做逐字着色。</p>
+    </section>
+
+    <section>
+      <h2>小节线对不齐 / 切分不准</h2>
+      <p>鼓谱与简谱的小节线来自自动节拍分析。遇到前奏很长、弱起或变速的曲子可能会差半小节到一小节。播放页的校准条可以手动拖动小节偏移，锁定后不再自动改写。</p>
+    </section>
+
+    <section>
+      <h2>我的文件会被上传吗</h2>
+      <p>不会。歌曲、歌词、分轨与谱面全部留在设备内。唯一的外发请求是「在线歌词搜索」——只发送歌名、歌手、时长三个关键词，且可以在「设置 → 歌词」里关闭。详见<a href="privacy-policy.html">隐私政策</a>。</p>
+    </section>
+
+    <section>
+      <h2>怎么彻底删除数据</h2>
+      <p>所有数据都在 App 沙盒内，从设备上删除 App 即全部清除。App 不需要账号，服务端没有任何副本。</p>
+    </section>
+
+    <section>
+      <h2>反馈问题与功能建议</h2>
+      <p>邮件里请尽量写清：哪首歌（或哪类音频）、在哪一步出问题、期望的结果与实际结果。能附上截图更好。崩溃类问题请附上「设置 → 隐私与安全性 → 分析与改进 → 分析数据」里对应的日志文件名。</p>
+    </section>
+  </div>
+
+  <!-- English -->
+  <div class="en">
+    <div class="card">
+      <p class="lead"><strong>Need a hand?</strong> Email <a href="mailto:chuvface@gmail.com">chuvface@gmail.com</a> with your device model, OS version, and a short description of the problem. We usually reply within three business days.</p>
+    </div>
+
+    <section>
+      <h2>Importing songs</h2>
+      <p>The "+" button on the home screen offers four routes: the file picker, the system music library, AirDrop or a cable copy into the app sandbox, and Wi-Fi transfer from a browser. Drop a matching <code>.lrc</code> file next to the audio and the lyrics pair up automatically.</p>
+    </section>
+
+    <section>
+      <h2>Why transcription takes a while</h2>
+      <p>Stem separation, drum transcription, and numbered-notation transcription all run on-device with neural networks. Nothing is uploaded, and the cost is time: a four-minute song takes tens of seconds to separate the first time. Results are cached, so reopening is instant.</p>
+      <p>Word-by-word alignment requires an extra speech model download and is optional. Playback and lyric highlighting work without it; only per-character coloring is skipped.</p>
+    </section>
+
+    <section>
+      <h2>Bar lines do not line up</h2>
+      <p>Bar lines come from automatic beat tracking. Long intros, pickup bars, and tempo changes can land half a bar or a full bar off. The calibration bar on the player screen lets you drag the bar offset by hand; once locked, it is no longer adjusted automatically.</p>
+    </section>
+
+    <section>
+      <h2>Is my audio uploaded?</h2>
+      <p>No. Songs, lyrics, stems, and scores stay on the device. The only outbound request is online lyrics search, which sends just the title, artist, and duration, and can be switched off in Settings → Lyrics. See the <a href="privacy-policy.html">privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Deleting your data</h2>
+      <p>Everything lives inside the app sandbox. Deleting the app removes all of it. There is no account and no server-side copy.</p>
+    </section>
+
+    <section>
+      <h2>Reporting a problem</h2>
+      <p>Please include which song (or kind of audio), which step failed, and what you expected versus what happened. Screenshots help. For crashes, attach the matching log name from Settings → Privacy &amp; Security → Analytics &amp; Improvements → Analytics Data.</p>
+    </section>
+  </div>
+
+  <footer>
+    <p class="zh">音速识谱 YS Read Music · <a href="privacy-policy.html">隐私政策</a></p>
+    <p class="en">YS Read Music · <a href="privacy-policy.html">Privacy Policy</a></p>
+  </footer>
+
+</div>
+<script>
+function setLang(lang) {
+  document.body.setAttribute('data-lang', lang);
+  document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'zh-Hans');
+  try { localStorage.setItem('lang', lang); } catch (e) {}
+}
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var lang = saved || ((navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
